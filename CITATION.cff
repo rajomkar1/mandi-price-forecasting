@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this analysis, please cite it as below, and credit Agmarknet / data.gov.in for the data."
+title: "Mandi price forecasting: onion, tomato, potato, green chilli, garlic and ginger"
+authors:
+  - alias: rajomkar1
+type: software
+license: MIT
+version: 0.1.0
+date-released: 2026-12-16
+keywords:
+  - time series
+  - forecasting
+  - agriculture
+  - india
+  - agmarknet

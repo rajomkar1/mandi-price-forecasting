@@ -1,0 +1,8 @@
+# keep GitHub's language bar honest: notebooks and data are not hand-written code
+*.ipynb linguist-documentation
+data/** linguist-vendored
+reports/** linguist-generated
+
+*.csv text eol=lf
+*.py text eol=lf
+*.png binary
